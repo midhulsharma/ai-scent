@@ -1,0 +1,6 @@
+{
+  "name": "AuraScent AI",
+  "description": "AI-powered global fragrance recommendation engine and real-time perfume analyzer powered by live Google Search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
